@@ -1,0 +1,6 @@
+{
+  "name": "Halvorsen Studio — Photography Portfolio",
+  "description": "Editorial, architectural, and fine art photography portfolio featuring a fullscreen stacked showcase slider and an asymmetric pattern gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
